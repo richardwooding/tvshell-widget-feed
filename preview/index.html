@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- Preview: mounts the built widget (dist/index.js) at every manifest size
+     with the test fixtures, on a card like the shell's. Run `npm run build`,
+     serve the repo root (e.g. `python3 -m http.server`) and open /preview/. -->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root{color-scheme:dark;--tv-text:#fff;--tv-muted:rgb(255 255 255 / 68%);--tv-accent:#4f8cff;
+    --tv-font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+  body{margin:0;padding:24px;background:linear-gradient(135deg,#1d2b3a,#3a2a2f);font-family:var(--tv-font);color:var(--tv-text)}
+  .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+  figure{margin:0}
+  figcaption{font:13px monospace;color:#ccc;margin-bottom:4px}
+  .card{background:rgb(12 14 20 / 62%);border-radius:14px;overflow:hidden}
+  .tile{width:100%;height:100%;container-type:size;--tv-gap:4cqmin;overflow:hidden}
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap"></div>
+<script type="module" src="./preview.js"></script>
+</body>
+</html>

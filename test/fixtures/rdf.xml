@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns="http://purl.org/rss/1.0/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:syn="http://purl.org/rss/1.0/modules/syndication/">
+  <channel rdf:about="https://science.example.net/">
+    <title>Science Daily Digest</title>
+    <link>https://science.example.net/</link>
+    <description>New results</description>
+    <syn:updatePeriod>hourly</syn:updatePeriod>
+    <items>
+      <rdf:Seq>
+        <rdf:li rdf:resource="https://science.example.net/a/1"/>
+        <rdf:li rdf:resource="https://science.example.net/a/2"/>
+      </rdf:Seq>
+    </items>
+  </channel>
+  <item rdf:about="https://science.example.net/a/1">
+    <title>Caf&#233; chemistry: why foam lasts</title>
+    <link>https://science.example.net/a/1</link>
+    <description>Researchers measured bubbles (étude) in espresso.</description>
+    <dc:date>2026-12-29T06:00:00+01:00</dc:date>
+    <dc:creator>A. Writer</dc:creator>
+  </item>
+  <item rdf:about="https://science.example.net/a/2">
+    <title>New comet spotted</title>
+    <link>https://science.example.net/a/2</link>
+    <description>Visible with binoculars next week.</description>
+    <dc:date>2026-12-28T22:10:00Z</dc:date>
+  </item>
+</rdf:RDF>

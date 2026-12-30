@@ -1,25 +1,31 @@
 {
-  "id": "io.github.your-name.weather",
-  "name": "Weather",
+  "id": "io.github.richardwooding.feed",
+  "name": "Feed",
   "version": "0.1.0",
-  "description": "Current temperature from Open-Meteo (no API key needed).",
-  "author": "Your Name",
-  "homepage": "https://github.com/your-name/tvshell-widget-weather",
+  "description": "Latest headlines from RSS, Atom and JSON Feed sources, newest first.",
+  "author": "Richard Wooding",
+  "homepage": "https://github.com/richardwooding/tvshell-widget-feed",
   "entry": "dist/index.js",
-  "sizes": [{ "w": 6, "h": 3 }, { "w": 4, "h": 3 }],
-  "interactive": false,
+  "sizes": [{ "w": 8, "h": 6 }, { "w": 6, "h": 4 }, { "w": 12, "h": 8 }, { "w": 8, "h": 4 }],
+  "interactive": true,
   "minRefreshSeconds": 600,
   "permissions": {
-    "hosts": ["api.open-meteo.com"]
+    "settingsHosts": ["feeds"]
   },
   "settings": {
     "type": "object",
-    "required": ["latitude", "longitude"],
+    "required": ["feeds"],
     "properties": {
-      "place": { "type": "string", "title": "Place name", "default": "Cape Town" },
-      "latitude": { "type": "number", "title": "Latitude", "default": -33.92, "minimum": -90, "maximum": 90 },
-      "longitude": { "type": "number", "title": "Longitude", "default": 18.42, "minimum": -180, "maximum": 180 },
-      "units": { "type": "string", "title": "Units", "enum": ["celsius", "fahrenheit"], "default": "celsius" }
+      "feeds": {
+        "type": "string",
+        "format": "textarea",
+        "title": "Feed addresses",
+        "description": "RSS, Atom or JSON Feed addresses (https), one per line.",
+        "default": "https://feeds.bbci.co.uk/news/world/rss.xml"
+      },
+      "maxItems": { "type": "integer", "title": "Headlines", "description": "How many headlines to keep (the tile shows as many as fit).", "default": 8, "minimum": 1, "maximum": 50 },
+      "refreshMinutes": { "type": "integer", "title": "Refresh every (minutes)", "default": 30, "minimum": 10, "maximum": 1440 },
+      "showSummary": { "type": "boolean", "title": "Show summaries", "description": "A one-line summary under each headline when the tile is tall enough.", "default": false }
     }
   }
 }

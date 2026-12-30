@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title type="text">Example Engineering Blog</title>
+  <subtitle>Notes from the team</subtitle>
+  <link href="https://blog.example.com/feed.atom" rel="self"/>
+  <link href="https://blog.example.com/"/>
+  <id>urn:uuid:60a76c80-d399-11d9-b91C-0003939e0af6</id>
+  <updated>2026-12-29T10:00:00Z</updated>
+  <author><name>The Team</name></author>
+  <entry>
+    <title type="html">Shipping &lt;code&gt;v2.0&lt;/code&gt; of the parser</title>
+    <link rel="alternate" type="text/html" href="https://blog.example.com/2026/12/parser-v2"/>
+    <link rel="edit" href="https://blog.example.com/edit/42"/>
+    <id>tag:blog.example.com,2026:42</id>
+    <published>2026-12-29T09:45:00+02:00</published>
+    <updated>2026-12-29T10:00:00Z</updated>
+    <summary type="html">&lt;p&gt;Faster, smaller and &lt;strong&gt;stricter&lt;/strong&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Why we moved to container queries</title>
+    <link href="https://blog.example.com/2026/12/container-queries"/>
+    <id>tag:blog.example.com,2026:41</id>
+    <updated>2026-12-27T16:20:30.500-05:00</updated>
+    <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><p>Sizing text with <em>cqh</em> units keeps tiles readable.</p><p>Before the change, every widget guessed at its own scale, so a headline that looked right on a small tile was enormous on a large one and tiny on a phone-sized preview. Container queries let each tile measure itself.</p><p>We also removed the last fixed pixel values from the stylesheet, which fixed three long-standing layout bugs on the living-room TV and made the settings preview match what you see from the sofa.</p></div></content>
+  </entry>
+</feed>

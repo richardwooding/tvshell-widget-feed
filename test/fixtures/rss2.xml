@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet title="XSL_formatting" type="text/xsl" href="/shared/bsp/xsl/rss/nolsol.xsl"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+    <channel>
+        <title><![CDATA[World News & Analysis]]></title>
+        <description><![CDATA[World news from around the globe]]></description>
+        <link>https://news.example.org/world</link>
+        <image>
+            <url>https://news.example.org/logo.png</url>
+            <title>World News &amp; Analysis</title>
+            <link>https://news.example.org/world</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Tue, 29 Dec 2026 12:41:13 GMT</lastBuildDate>
+        <atom:link href="https://news.example.org/world/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) Example News]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Leaders meet for late-night climate talks]]></title>
+            <description><![CDATA[<p>Negotiators worked <b>through the night</b> as the deadline&nbsp;passed.</p><p>Read more <a href="https://news.example.org/x">here</a>.</p><script>alert(1)</script>]]></description>
+            <link>https://news.example.org/world/climate-talks-123</link>
+            <guid isPermaLink="false">https://news.example.org/world/climate-talks-123#0</guid>
+            <pubDate>Tue, 29 Dec 2026 11:30:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.example.org/1.jpg"/>
+        </item>
+        <item>
+            <title>Markets rally &amp; bonds slip</title>
+            <description>&lt;p&gt;Shares rose &lt;em&gt;sharply&lt;/em&gt; on Tuesday &amp;amp; analysts said&lt;br/&gt;more gains could follow.&lt;/p&gt;</description>
+            <link>https://news.example.org/business/markets-456</link>
+            <guid isPermaLink="true">https://news.example.org/business/markets-456</guid>
+            <pubDate>Tue, 29 Dec 2026 06:15:00 -0500</pubDate>
+            <dc:creator>Business desk</dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Quake strikes off coast; no tsunami warning]]></title>
+            <description><![CDATA[A magnitude 6.1 earthquake struck offshore.]]></description>
+            <content:encoded><![CDATA[<div><p>A magnitude 6.1 earthquake struck offshore early on Tuesday.</p><img src="https://x.example.org/q.jpg"/></div>]]></content:encoded>
+            <link>https://news.example.org/world/quake-789</link>
+            <guid>https://news.example.org/world/quake-789</guid>
+            <pubDate>Tue, 29 Dec 2026 20:05:00 +0900</pubDate>
+        </item>
+        <item>
+            <title>Festival lights up the old town</title>
+            <description>Thousands gathered for the annual festival.</description>
+            <link>https://news.example.org/culture/festival-1</link>
+            <pubDate>Mon, 28 Dec 2026 19:00:00 PST</pubDate>
+        </item>
+        <item>
+            <title>Undated item from the archive</title>
+            <link>https://news.example.org/archive/1</link>
+        </item>
+    </channel>
+</rss>
