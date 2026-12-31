@@ -1,7 +1,7 @@
 {
   "id": "io.github.richardwooding.feed",
   "name": "Feed",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Latest headlines from RSS, Atom and JSON Feed sources, newest first.",
   "author": "Richard Wooding",
   "homepage": "https://github.com/richardwooding/tvshell-widget-feed",

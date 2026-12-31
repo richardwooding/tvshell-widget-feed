@@ -295,21 +295,26 @@ export function mountFeed(root: HTMLElement, ctx: WidgetContext, opts: MountOpti
       first = 0;
       render();
     }),
+    // Keys this widget can't use (Left/Right, Up on the first headline, Down
+    // on the last, anything while loading) return false: tvshell then leaves
+    // the widget and moves on, so the remote never seems dead.
     ctx.onKey((key) => {
-      if (!entered) return;
+      if (!entered || !headlines.length) return false;
       switch (key) {
         case "ArrowDown":
+          if (selected >= headlines.length - 1) return false;
           move(1);
-          break;
+          return true;
         case "ArrowUp":
+          if (selected <= 0) return false;
           move(-1);
-          break;
+          return true;
         case "Enter":
-          if (headlines.length) {
-            open = !open;
-            render();
-          }
-          break;
+          open = !open;
+          render();
+          return true;
+        default:
+          return false;
       }
     }),
   ];
